@@ -1,1 +1,1 @@
-Welcome to the NSys2D wiki!
+This is the `NSys2D` wiki, based on official documentation to software and therefore written in Russian language.
