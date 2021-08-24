@@ -25,5 +25,5 @@
 - [Добавление нового элемента](https://github.com/StanleySane/NSys2D/wiki/Добавление-нового-элемента)
 - [Добавление новой функции](https://github.com/StanleySane/NSys2D/wiki/Добавление-новой-функции)
 - [Процедура смены версии](https://github.com/StanleySane/NSys2D/wiki/Процедура-смены-версии)
-- [Описание классов Nsys2D](https://github.com/StanleySane/NSys2D/wiki/Описание-классов-Nsys2D)
+- [Описание классов](https://github.com/StanleySane/NSys2D/wiki/Описание-классов)
 - [Список недоработок](https://github.com/StanleySane/NSys2D/wiki/Список-недоработок)
