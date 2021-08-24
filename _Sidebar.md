@@ -18,7 +18,7 @@
   - [Переменные](https://github.com/StanleySane/NSys2D/wiki/Переменные)
   - Примеры использования глобальных переменных
     - [Стержень](https://github.com/StanleySane/NSys2D/wiki/Стержень)
-    - [Распределённая сила](https://github.com/StanleySane/NSys2D/wiki/Распределённая сила)
+    - [Распределённая сила](https://github.com/StanleySane/NSys2D/wiki/Распределённая-сила)
     - [Кусочно-линейная пружина](https://github.com/StanleySane/NSys2D/wiki/Кусочно-линейная-пружина)
   - [Всплывающие подсказки](https://github.com/StanleySane/NSys2D/wiki/Всплывающие-подсказки)
   - [Степени свободы](https://github.com/StanleySane/NSys2D/wiki/Степени-свободы)
