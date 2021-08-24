@@ -1,30 +1,29 @@
 - [Home](https://github.com/StanleySane/NSys2D/wiki/Home)
 - [Введение](https://github.com/StanleySane/NSys2D/wiki/Введение)
-
-- Îïèñàíèå ïðîãðàììû. Èíòåðôåéñ ïîëüçîâàòåëÿ
-  - [Ââîä ðàñ÷åòíîé ñõåìû][https://github.com/StanleySane/NSys2D/wiki/Chapter7.1]
-    - [Ââîä êîíå÷íûõ ýëåìåíòîâ][https://github.com/StanleySane/NSys2D/wiki/Chapter7.1.1]
-    - [Ïàðàìåòðû êîíå÷íûõ ýëåìåíòîâ][https://github.com/StanleySane/NSys2D/wiki/Chapter7.1.2]
-    - [Êîîðäèíàòû óçëîâ è òèï çàêðåïëåíèÿ][https://github.com/StanleySane/NSys2D/wiki/Chapter7.1.3]
-    - [Íà÷àëüíûå óñëîâèÿ][https://github.com/StanleySane/NSys2D/wiki/Chapter7.1.4]
-    - [Âíåøíåå âîçìóùåíèå][https://github.com/StanleySane/NSys2D/wiki/Chapter7.1.5]
-    - [Âçàèìíàÿ ñïåêòðàëüíàÿ ïëîòíîñòü][https://github.com/StanleySane/NSys2D/wiki/Chapter7.1.6]
-    - [Ñîõðàíåíèå ðàñ÷åòíîé ñõåìû íà äèñêå][https://github.com/StanleySane/NSys2D/wiki/Chapter7.1.7]
-  - [Èíòåãðèðîâàíèå][https://github.com/StanleySane/NSys2D/wiki/Chapter7.2]
-  - [Àìïëèòóäíî-÷àñòîòíûå õàðàêòåðèñòèêè][https://github.com/StanleySane/NSys2D/wiki/Chapter7.3]
-  - [Ñîáñòâåííûå ÷àñòîòû è ôîðìû][https://github.com/StanleySane/NSys2D/wiki/Chapter7.4]
-  - [Ñïåêòðàëüíàÿ ïëîòíîñòü âûõîäíîãî ïðîöåññà][https://github.com/StanleySane/NSys2D/wiki/Chapter7.5]
-  - [Ðàáîòà ñ ãðàôèêàìè][https://github.com/StanleySane/NSys2D/wiki/Chapter7.6]
-  - [Àâòîêîððåêòèðîâêà][https://github.com/StanleySane/NSys2D/wiki/Chapter7.7]
-  - [Ïåðåìåííûå][https://github.com/StanleySane/NSys2D/wiki/Variables]
-  - Ïðèìåðû èñïîëüçîâàíèÿ ãëîáàëüíûõ ïåðåìåííûõ
-    - [Ñòåðæåíü][https://github.com/StanleySane/NSys2D/wiki/GlobalVarsRodSample]
-    - [Ðàñïðåäåë¸ííàÿ ñèëà][https://github.com/StanleySane/NSys2D/wiki/GlobalVarsDistributedStress]
-    - [Êóñî÷íî-ëèíåéíàÿ ïðóæèíà][https://github.com/StanleySane/NSys2D/wiki/GlobalVarsPiecewiseLinearSpring]
-  - [Âñïëûâàþùèå ïîäñêàçêè][https://github.com/StanleySane/NSys2D/wiki/Tooltips]
-  - [Ñòåïåíè ñâîáîäû][https://github.com/StanleySane/NSys2D/wiki/DOFs]
-- [Äîáàâëåíèå íîâîãî ýëåìåíòà][https://github.com/StanleySane/NSys2D/wiki/AddNewElement]
-- [Äîáàâëåíèå íîâîé ôóíêöèè][https://github.com/StanleySane/NSys2D/wiki/AddNewFunction]
-- [Ïðîöåäóðà ñìåíû âåðñèè][https://github.com/StanleySane/NSys2D/wiki/UpdateVersion]
-- [Îïèñàíèå êëàññîâ Nsys2D][https://github.com/StanleySane/NSys2D/wiki/Classes]
-- [Ñïèñîê íåäîðàáîòîê][https://github.com/StanleySane/NSys2D/wiki/Issues]
+- Описание программы. Интерфейс пользователя
+  - [Ввод расчетной схемы](https://github.com/StanleySane/NSys2D/wiki/Ввод-расчетной-схемы)
+    - [Ввод конечных элементов](https://github.com/StanleySane/NSys2D/wiki/Chapter7.1.1)
+    - [Параметры конечных элементов](https://github.com/StanleySane/NSys2D/wiki/Chapter7.1.2)
+    - [Координаты узлов и тип закрепления](https://github.com/StanleySane/NSys2D/wiki/Chapter7.1.3)
+    - [Начальные условия](https://github.com/StanleySane/NSys2D/wiki/Chapter7.1.4)
+    - [Внешнее возмущение](https://github.com/StanleySane/NSys2D/wiki/Chapter7.1.5)
+    - [Взаимная спектральная плотность](https://github.com/StanleySane/NSys2D/wiki/Chapter7.1.6)
+    - [Сохранение расчетной схемы на диске](https://github.com/StanleySane/NSys2D/wiki/Chapter7.1.7)
+  - [Интегрирование](https://github.com/StanleySane/NSys2D/wiki/Chapter7.2)
+  - [Амплитудно-частотные характеристики](https://github.com/StanleySane/NSys2D/wiki/Chapter7.3)
+  - [Собственные частоты и формы](https://github.com/StanleySane/NSys2D/wiki/Chapter7.4)
+  - [Спектральная плотность выходного процесса](https://github.com/StanleySane/NSys2D/wiki/Chapter7.5)
+  - [Работа с графиками](https://github.com/StanleySane/NSys2D/wiki/Chapter7.6)
+  - [Автокорректировка](https://github.com/StanleySane/NSys2D/wiki/Chapter7.7)
+  - [Переменные](https://github.com/StanleySane/NSys2D/wiki/Variables)
+  - Примеры использования глобальных переменных
+    - [Стержень](https://github.com/StanleySane/NSys2D/wiki/GlobalVarsRodSample)
+    - [Распределённая сила](https://github.com/StanleySane/NSys2D/wiki/GlobalVarsDistributedStress)
+    - [Кусочно-линейная пружина](https://github.com/StanleySane/NSys2D/wiki/GlobalVarsPiecewiseLinearSpring)
+  - [Всплывающие подсказки](https://github.com/StanleySane/NSys2D/wiki/Tooltips)
+  - [Степени свободы](https://github.com/StanleySane/NSys2D/wiki/DOFs)
+- [Добавление нового элемента](https://github.com/StanleySane/NSys2D/wiki/AddNewElement)
+- [Добавление новой функции](https://github.com/StanleySane/NSys2D/wiki/AddNewFunction)
+- [Процедура смены версии](https://github.com/StanleySane/NSys2D/wiki/UpdateVersion)
+- [Описание классов Nsys2D](https://github.com/StanleySane/NSys2D/wiki/Classes)
+- [Список недоработок](https://github.com/StanleySane/NSys2D/wiki/Issues)
